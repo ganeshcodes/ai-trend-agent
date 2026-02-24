@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Environment files / secrets
+.env
+.env.*
+secrets.yml
+
+# Editor / IDE
+.idea/
+.vscode/
+.ropeproject/
+
+# macOS
+.DS_Store
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Testing / coverage
+.pytest_cache/
+*.coverage
+.coverage.*
+coverage.xml
+
+# Byte-compiled / caches
+*.egg-info/
+*.eggs/
+*.whl
+build/
+dist/
+
+# Python packaging
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / tooling
+Thumbs.db
+
+# Node
+node_modules/
+
+# Docker
+.dockerignore
+
+# Local large data / runtime state (do not commit local DBs/backing stores)
+qdrant_data/
+raft_state.json
+
+# Other
+*.pem
+*.key

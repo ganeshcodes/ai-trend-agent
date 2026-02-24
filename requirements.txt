@@ -1,0 +1,8 @@
+langchain
+langgraph
+qdrant-client
+fastapi
+uvicorn
+requests
+sentence-transformers
+feedparser
